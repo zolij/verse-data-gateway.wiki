@@ -9,9 +9,11 @@ The gateway does not control the game. Collection and each network destination
 require explicit user action; no telemetry fields are selected automatically.
 The local MFD is unencrypted and should only be used on a trusted network.
 
-> **Current Star Citizen compatibility: PTU only.** The telemetry protocol is
-> based on PTU `5.0.202.205` (changelist `13238477`). LIVE is not supported;
-> other PTU builds are not guaranteed to work.
+> **Current Star Citizen compatibility: PTU only.** The PTU installation
+> checked on Nov 22, 2026 reports build `5.0.202.10025` (changelist
+> `13248297`; manifest dated Nov 20, 2026). The gateway's telemetry mapping
+> was recovered from PTU `5.0.202.205` (changelist `13238477`), so compatibility
+> with other builds is not guaranteed. LIVE is not supported.
 
 ## Guides
 

@@ -3,9 +3,11 @@
 ## Requirements
 
 - Windows 11 x64.
-- Star Citizen PTU. The gateway currently does not support LIVE; its telemetry
-  protocol is based on PTU `5.0.202.205` (changelist `13238477`), and other
-  PTU builds are not guaranteed to work.
+- Star Citizen PTU only; LIVE is unsupported. The PTU installation checked on
+  Nov 22, 2026 reports build `5.0.202.10025` (changelist `13248297`; manifest
+  dated Nov 20, 2026). The gateway's telemetry mapping was recovered from PTU
+  `5.0.202.205` (changelist `13238477`), so compatibility with other builds is
+  not guaranteed.
 - A trusted local network if you plan to use the phone/tablet MFD.
 
 The application is distributed as a self-contained Windows installer; a

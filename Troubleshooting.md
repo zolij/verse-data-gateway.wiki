@@ -2,10 +2,12 @@
 
 ## The gateway does not receive game telemetry
 
-The application currently supports **PTU only**; LIVE is unsupported. Its
-telemetry protocol is based on PTU `5.0.202.205` (changelist `13238477`), and
-other PTU builds are not guaranteed to work. If the game is running LIVE,
-switch to the PTU build before troubleshooting the connection.
+The application currently supports **PTU only**; LIVE is unsupported. The PTU
+installation checked on Nov 22, 2026 reports build `5.0.202.10025` (changelist
+`13248297`). The gateway's telemetry mapping was recovered from PTU
+`5.0.202.205` (changelist `13238477`), so compatibility with other builds is
+not guaranteed. If the game is running LIVE, switch to the PTU build before
+troubleshooting the connection.
 
 - Confirm the game's local telemetry service is enabled using the persistent
   `user.cfg` setup in [Getting Started](https://github.com/zolij/sc-telemetry-gateway/wiki/Getting-Started#install-and-enable-game-telemetry).

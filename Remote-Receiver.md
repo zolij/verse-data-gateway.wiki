@@ -4,9 +4,11 @@ Remote upload is optional and separate from the local MFD. The gateway sends
 only explicitly selected telemetry to a receiver that you operate. No receiver
 is included with the application.
 
-> **Game compatibility: PTU only.** The gateway currently does not support
-> LIVE. Its telemetry protocol is based on PTU `5.0.202.205` (changelist
-> `13238477`); other PTU builds are not guaranteed to work.
+> **Game compatibility: PTU only; LIVE is unsupported.** The PTU installation
+> checked on Nov 22, 2026 reports build `5.0.202.10025` (changelist
+> `13248297`). The gateway's telemetry mapping was recovered from PTU
+> `5.0.202.205` (changelist `13238477`), so compatibility with other builds is
+> not guaranteed.
 
 ## Configure
 
