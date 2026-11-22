@@ -111,6 +111,11 @@ support; on iPhone/iPad, adding the page to the Home Screen and launching it
 there can provide a standalone display. Exit Focus, Escape, or the browser's
 fullscreen exit returns to the normal view.
 
+![Sample flight deck in Focus Mode with page navigation and instruments](https://raw.githubusercontent.com/wiki/zolij/sc-telemetry-gateway/assets/sample-focus-mode.png)
+
+This Focus Mode example uses synthetic telemetry in a local browser preview;
+the **LIVE** indicators reflect a mocked connection, not a live game capture.
+
 In the unreleased `feature/mfd-qr-pairing-permissions` branch, focus mode also
 tries to keep the screen awake. It uses the Screen Wake Lock API when available,
 or a subtle local silent video background as a best-effort fallback for HTTP.
