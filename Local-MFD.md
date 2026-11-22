@@ -108,6 +108,14 @@ support; on iPhone/iPad, adding the page to the Home Screen and launching it
 there can provide a standalone display. Exit Focus, Escape, or the browser's
 fullscreen exit returns to the normal view.
 
+In the unreleased `feature/mfd-qr-pairing-permissions` branch, focus mode also
+tries to keep the screen awake. It uses the Screen Wake Lock API when available,
+or a tiny local silent video as a best-effort fallback for HTTP. The browser
+reports failed or interrupted attempts, but successful video playback does not
+guarantee the screen will stay on: browser and power-saving settings can still
+turn it off. The attempt ends on exit and is retried when the page becomes
+visible again.
+
 In the profile editor, assign known game events to pages with **Auto-switch to
 this page**. Enable `events.events.type` in PC MFD settings and restart
 collection for event data. Events assigned to a page are unique within that
