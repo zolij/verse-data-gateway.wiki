@@ -12,10 +12,6 @@ while profiles are stored on the PC and shared with approved displays.
 
 ## Enable and pair
 
-> These pairing instructions describe the unreleased
-> `feature/mfd-qr-pairing-permissions` branch. Earlier releases require a
-> separate PC approval and pairings do not survive a gateway restart.
-
 1. In **Settings > Local MFD**, select a network interface and port, select
    fields under **MFD fields**, and enable local MFD access.
 2. Apply settings and explicitly start collection.
