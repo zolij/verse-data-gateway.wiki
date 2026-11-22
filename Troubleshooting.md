@@ -2,15 +2,10 @@
 
 ## The gateway does not receive game telemetry
 
-- Confirm the game telemetry service is enabled in the game console:
-
-  ```text
-  grpc.client.server.port 50051
-  grpc.client.server.external 0
-  server.game.telemetry.enabled 1
-  ```
-
-- Check the configured port under **Settings > Game**.
+- Confirm the game's local telemetry service is enabled using the persistent
+  `user.cfg` setup in [Getting Started](https://github.com/zolij/sc-telemetry-gateway/wiki/Getting-Started#install-and-enable-game-telemetry).
+  Check that its port matches **Settings > Game > Game port**. For a quick
+  current-session test, the same settings can be entered in the game console.
 - Select **Start collection**; collection is paused on launch and does not
   resume automatically.
 - Confirm the expected fields are selected for the destination you are using.

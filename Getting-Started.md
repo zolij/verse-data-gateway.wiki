@@ -15,17 +15,34 @@ and may show a Windows publisher or SmartScreen warning. See the
 
 1. Download `Setup.exe` from [GitHub Releases](https://github.com/zolij/sc-telemetry-gateway/releases),
    install it for your Windows user, and launch the app.
-2. In the Star Citizen console, configure and enable the local telemetry
-   service:
+2. Configure the local telemetry service persistently in `user.cfg`. For the
+   LIVE build, create or edit the file in the build folder's root, usually
+   `...\Roberts Space Industries\StarCitizen\LIVE\user.cfg` (not inside the
+   `USER` subfolder). PTU and other channels have their own build folders.
+   Keep any existing settings and add one assignment per line:
 
    ```text
-   grpc.client.server.port 50051
-   grpc.client.server.external 0
-   server.game.telemetry.enabled 1
+   grpc.client.server.port = 50051
+   grpc.client.server.external = 0
+   server.game.telemetry.enabled = 1
    ```
 
-3. In the gateway dashboard, open **Settings** and check the game port under
-   **Game**.
+   These settings do the following:
+
+   - `grpc.client.server.port` chooses the local gRPC telemetry port. The
+     gateway's **Settings > Game > Game port** must match it. The gateway
+     defaults to `50051`, which is used in this example.
+   - `grpc.client.server.external = 0` keeps the game service from accepting
+     external network connections. The gateway connects to `127.0.0.1` on the
+     same PC, so leave this set to `0`.
+   - `server.game.telemetry.enabled = 1` enables the game's telemetry stream.
+     Set it to `0` to disable that stream.
+
+   Save the file and restart Star Citizen so it reads the settings at launch.
+   Entering the same commands in the in-game console is useful for a quick
+   current-session test; `user.cfg` is the recommended persistent setup.
+3. In the gateway dashboard, check that **Settings > Game > Game port** matches
+   the configured port.
 4. Choose **Start collection** when you are ready. Collection is paused on
    every application launch and is never resumed automatically.
 
