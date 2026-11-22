@@ -39,7 +39,10 @@ device in the dashboard and choose **Revoke** to remove its permission and
 disconnect it. To pair again after revocation, create and scan a fresh QR code
 or use **PAIR AGAIN** and enter a fresh code. Scanning a fresh code initiates
 pairing even if the browser still holds an old token. The gateway supports up
-to eight active approved browser sessions.
+to eight active approved browser sessions. Re-pairing the same browser replaces
+its earlier permission and disconnects its old sessions. On gateway startup,
+duplicate records for the same generated identifier are reduced to the most
+recent permission; if the browser no longer has that token, pair it again.
 
 Local MFD traffic is unencrypted HTTP and WebSocket. The browser connection,
 pairing codes, credentials, and telemetry can be observed or modified by
