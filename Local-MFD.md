@@ -113,8 +113,8 @@ fullscreen exit returns to the normal view.
 
 In the unreleased `feature/mfd-qr-pairing-permissions` branch, focus mode also
 tries to keep the screen awake. It uses the Screen Wake Lock API when available,
-or a tiny local silent video as a best-effort fallback for HTTP. The browser
-reports failed or interrupted attempts, but successful video playback does not
+or a subtle local silent video background as a best-effort fallback for HTTP.
+The browser reports failed or interrupted attempts, but successful video playback does not
 guarantee the screen will stay on: browser and power-saving settings can still
 turn it off. The attempt ends on exit and is retried when the page becomes
 visible again.
