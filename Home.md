@@ -9,10 +9,6 @@ The gateway does not control the game. Collection and each network destination
 require explicit user action; no telemetry fields are selected automatically.
 The local MFD is unencrypted and should only be used on a trusted network.
 
-> **Pairing documentation:** QR pairing and persistent device permissions
-> describe the unreleased `feature/mfd-qr-pairing-permissions` branch. Existing
-> releases may still require PC approval and pairing again after a restart.
-
 > **Current Star Citizen compatibility: PTU only.** The PTU installation
 > checked on Nov 22, 2026 reports build `5.0.202.10025` (changelist
 > `13248297`; manifest dated Nov 20, 2026). The gateway's telemetry mapping
