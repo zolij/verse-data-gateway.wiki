@@ -9,6 +9,10 @@ The gateway does not control the game. Collection and each network destination
 require explicit user action; no telemetry fields are selected automatically.
 The local MFD is unencrypted and should only be used on a trusted network.
 
+> **Current Star Citizen compatibility: PTU only.** The telemetry protocol is
+> based on PTU `5.0.202.205` (changelist `13238477`). LIVE is not supported;
+> other PTU builds are not guaranteed to work.
+
 ## Guides
 
 - [Getting started](https://github.com/zolij/sc-telemetry-gateway/wiki/Getting-Started): install the app, enable the game

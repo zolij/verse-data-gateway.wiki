@@ -4,6 +4,10 @@ The gateway serves a browser-based, customizable MFD over a local network. It
 has no built-in layouts: each browser can choose its active profile and page,
 while profiles are stored on the PC and shared with approved displays.
 
+> **Game compatibility: PTU only.** The gateway currently does not support
+> LIVE. Its telemetry protocol is based on PTU `5.0.202.205` (changelist
+> `13238477`); other PTU builds are not guaranteed to work.
+
 ## Enable and pair
 
 1. In **Settings > Local MFD**, select a network interface and port, select

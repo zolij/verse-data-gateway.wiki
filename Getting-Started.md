@@ -3,7 +3,9 @@
 ## Requirements
 
 - Windows 11 x64.
-- Star Citizen with its local gRPC telemetry service available.
+- Star Citizen PTU. The gateway currently does not support LIVE; its telemetry
+  protocol is based on PTU `5.0.202.205` (changelist `13238477`), and other
+  PTU builds are not guaranteed to work.
 - A trusted local network if you plan to use the phone/tablet MFD.
 
 The application is distributed as a self-contained Windows installer; a
@@ -16,10 +18,10 @@ and may show a Windows publisher or SmartScreen warning. See the
 1. Download `Setup.exe` from [GitHub Releases](https://github.com/zolij/sc-telemetry-gateway/releases),
    install it for your Windows user, and launch the app.
 2. Configure the local telemetry service persistently in `user.cfg`. For the
-   LIVE build, create or edit the file in the build folder's root, usually
-   `...\Roberts Space Industries\StarCitizen\LIVE\user.cfg` (not inside the
-   `USER` subfolder). PTU and other channels have their own build folders.
-   Keep any existing settings and add one assignment per line:
+   supported PTU build, create or edit the file in the build folder's root,
+   usually `...\Roberts Space Industries\StarCitizen\PTU\user.cfg` (not inside
+   the `USER` subfolder). Keep any existing settings and add one assignment
+   per line:
 
    ```text
    grpc.client.server.port = 50051

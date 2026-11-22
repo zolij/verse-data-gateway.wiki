@@ -4,6 +4,10 @@ Remote upload is optional and separate from the local MFD. The gateway sends
 only explicitly selected telemetry to a receiver that you operate. No receiver
 is included with the application.
 
+> **Game compatibility: PTU only.** The gateway currently does not support
+> LIVE. Its telemetry protocol is based on PTU `5.0.202.205` (changelist
+> `13238477`); other PTU builds are not guaranteed to work.
+
 ## Configure
 
 In **Settings > Remote upload**, enable remote upload and enter a full `wss://`

@@ -2,6 +2,11 @@
 
 ## The gateway does not receive game telemetry
 
+The application currently supports **PTU only**; LIVE is unsupported. Its
+telemetry protocol is based on PTU `5.0.202.205` (changelist `13238477`), and
+other PTU builds are not guaranteed to work. If the game is running LIVE,
+switch to the PTU build before troubleshooting the connection.
+
 - Confirm the game's local telemetry service is enabled using the persistent
   `user.cfg` setup in [Getting Started](https://github.com/zolij/sc-telemetry-gateway/wiki/Getting-Started#install-and-enable-game-telemetry).
   Check that its port matches **Settings > Game > Game port**. For a quick
@@ -13,9 +18,6 @@
 - Some fields may be absent from the game stream until the corresponding game
   state exists. Missing values are shown as unavailable rather than fabricated
   as zero.
-
-The protocol is build-specific and recovered from a PTU build, not an official
-or stable SDK. Compatibility with other builds is not guaranteed.
 
 ## A phone or tablet cannot open the MFD
 
