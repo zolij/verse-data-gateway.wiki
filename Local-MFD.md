@@ -27,7 +27,7 @@ analytics service, or runtime asset download is used for this local interface.
 
 ## Example display
 
-![Custom flight deck displaying sample speed, shield, hydrogen, and hull values](https://github.com/zolij/sc-telemetry-gateway/wiki/raw/master/assets/sample-flight-deck.png)
+![Custom flight deck displaying sample speed, shield, hydrogen, and hull values](https://raw.githubusercontent.com/wiki/zolij/sc-telemetry-gateway/assets/sample-flight-deck.png)
 
 This is the actual MFD interface rendered with synthetic example values in a
 local browser preview. It is not a live game capture; the displayed **LIVE**
@@ -42,7 +42,7 @@ and add:
 - **Status** tiles with exact raw-value labels and a fixed color palette.
 - **List** tiles for repeated fields.
 
-![MFD profile editor with a sample layout and shared-field library](https://github.com/zolij/sc-telemetry-gateway/wiki/raw/master/assets/sample-profile-editor.png)
+![MFD profile editor with a sample layout and shared-field library](https://raw.githubusercontent.com/wiki/zolij/sc-telemetry-gateway/assets/sample-profile-editor.png)
 
 This editor screenshot also uses synthetic values and fields. Changes shown in
 the editor are a draft until **Save to PC**.
