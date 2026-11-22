@@ -25,6 +25,14 @@ clients on the network. Use only a trusted network, configure Windows Firewall
 yourself, and do not forward the port on your router. No TLS, login page, CDN,
 analytics service, or runtime asset download is used for this local interface.
 
+## Example display
+
+![Custom flight deck displaying sample speed, shield, hydrogen, and hull values](https://github.com/zolij/sc-telemetry-gateway/wiki/raw/master/assets/sample-flight-deck.png)
+
+This is the actual MFD interface rendered with synthetic example values in a
+local browser preview. It is not a live game capture; the displayed **LIVE**
+indicator reflects only the mocked preview connection.
+
 ## Create and edit layouts
 
 Create a profile and add pages. In **Edit**, search the shared-field library
@@ -33,6 +41,11 @@ and add:
 - **Value** tiles for scalar fields.
 - **Status** tiles with exact raw-value labels and a fixed color palette.
 - **List** tiles for repeated fields.
+
+![MFD profile editor with a sample layout and shared-field library](https://github.com/zolij/sc-telemetry-gateway/wiki/raw/master/assets/sample-profile-editor.png)
+
+This editor screenshot also uses synthetic values and fields. Changes shown in
+the editor are a draft until **Save to PC**.
 
 Configure labels, decimal precision, and normal, wide, or large tile sizes.
 Rearrange tiles using their move handles, arrow keys, or the Left/Right
