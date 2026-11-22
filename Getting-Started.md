@@ -32,6 +32,13 @@ and may show a Windows publisher or SmartScreen warning. See the
 The gateway reads telemetry from the local game service. It does not issue game
 actions or expose game-control RPCs.
 
+## PC dashboard
+
+![Windows desktop dashboard of Star Citizen Telemetry Gateway](https://raw.githubusercontent.com/wiki/zolij/sc-telemetry-gateway/assets/sample-desktop-dashboard.png)
+
+This screenshot comes from a fresh Windows x64 build. It uses temporary
+synthetic settings, with collection paused and no game telemetry connected.
+
 ## Use a phone or tablet MFD
 
 1. In **Settings > Local MFD**, choose a network interface and port on a
