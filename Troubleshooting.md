@@ -1,0 +1,72 @@
+# Troubleshooting
+
+## The gateway does not receive game telemetry
+
+- Confirm the game telemetry service is enabled in the game console:
+
+  ```text
+  grpc.client.server.port 50051
+  grpc.client.server.external 0
+  server.game.telemetry.enabled 1
+  ```
+
+- Check the configured port under **Settings > Game**.
+- Select **Start collection**; collection is paused on launch and does not
+  resume automatically.
+- Confirm the expected fields are selected for the destination you are using.
+  MFD and remote-upload field selections are independent.
+- Some fields may be absent from the game stream until the corresponding game
+  state exists. Missing values are shown as unavailable rather than fabricated
+  as zero.
+
+The protocol is build-specific and recovered from a PTU build, not an official
+or stable SDK. Compatibility with other builds is not guaranteed.
+
+## A phone or tablet cannot open the MFD
+
+- Enable local MFD access in **Settings > Local MFD**, choose a reachable
+  network interface and port, and apply settings.
+- Make sure the device is on the same trusted network and use the exact
+  browser URL shown by the dashboard.
+- Configure Windows Firewall to permit access on the intended trusted network.
+  The gateway does not configure firewall rules for you.
+- Do not forward the port through a router or use an untrusted network.
+
+Pairing codes expire after two minutes and can be used once. Create a fresh
+code if it expires. A pending request must be approved on the PC. After a
+gateway restart, displays must pair again.
+
+## A field is missing, unknown, or stale
+
+Check that the field is selected under **MFD fields** and that it is available
+in the shared-field library. A selected field may still be unavailable before
+the game sends a value. Proto3 can omit genuine zero values, so the gateway
+cannot always distinguish them from values omitted by the producer. Stale or
+disconnected values are marked rather than presented as current.
+
+For a current/max gauge, select both the current and matching maximum fields.
+The values must be received with matching timestamps and connection state.
+
+## Receiver upload is not progressing
+
+- Confirm **Remote upload** is enabled, the WSS URL and API key are correct,
+  **Remote fields** are selected, and collection was started after applying
+  settings.
+- Check the collection status for authentication, protocol, or network errors.
+  A 401/403 or permanent protocol rejection requires user intervention.
+- Ensure the receiver authenticates the WebSocket upgrade, accepts batches
+  according to the [protocol](https://github.com/zolij/sc-telemetry-gateway/blob/main/docs/PROTOCOL.md), and acknowledges each
+  matching batch ID.
+- A disconnected receiver can cause backlog and eventual queue drops. The
+  in-memory queue is bounded and is not a durable store.
+
+## Settings or profile errors
+
+Corrupt settings and invalid profile stores are reported rather than silently
+replaced. Profile files are stored under
+`%LOCALAPPDATA%\StarCitizenTelemetryGateway`; back up exported profiles before
+moving to another PC. Do not share settings files because they may contain
+sensitive configuration.
+
+For install, update, and uninstall problems, see the
+[installation guide](https://github.com/zolij/sc-telemetry-gateway/blob/main/docs/INSTALLATION.md).
