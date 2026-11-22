@@ -57,18 +57,26 @@ actions or expose game-control RPCs.
 
 ![Windows desktop dashboard of Star Citizen Telemetry Gateway](https://raw.githubusercontent.com/wiki/zolij/sc-telemetry-gateway/assets/sample-desktop-dashboard.png)
 
-This screenshot comes from a fresh Windows x64 build. It uses temporary
-synthetic settings, with collection paused and no game telemetry connected.
+This screenshot shows the earlier PC-approval pairing interface. It uses
+temporary synthetic settings, with collection paused and no game telemetry
+connected; the unreleased QR-pairing dashboard differs.
 
 ## Use a phone or tablet MFD
+
+> These pairing instructions describe the unreleased
+> `feature/mfd-qr-pairing-permissions` branch. Earlier releases require a
+> separate PC approval and pairings do not survive a gateway restart. In those
+> releases, open the PC dashboard's browser URL, create a pairing code on the
+> PC, enter the code and a device label in the browser, then approve the
+> pending request on the PC.
 
 1. In **Settings > Local MFD**, choose a network interface and port on a
    trusted network, select the fields under **MFD fields**, and enable local
    MFD access. No interface or fields are selected by default.
 2. Apply settings, then start collection.
-3. Open the dashboard's browser URL on a device on the same network. Create a
-   pairing code, enter it and a device label in the browser, then approve the
-   pending request on the PC.
+3. Create a pairing code in the PC dashboard. On a device on the same network,
+   scan the displayed QR code, or open the dashboard's browser URL and enter
+   the code manually. Either method authorizes the display immediately.
 4. Create an MFD profile and add the instruments you want.
 
 The local MFD uses unencrypted HTTP and WebSocket traffic. Do not expose its

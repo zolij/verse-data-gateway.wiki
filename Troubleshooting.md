@@ -31,9 +31,14 @@ troubleshooting the connection.
   The gateway does not configure firewall rules for you.
 - Do not forward the port through a router or use an untrusted network.
 
-Pairing codes expire after two minutes and can be used once. Create a fresh
-code if it expires. A pending request must be approved on the PC. After a
-gateway restart, displays must pair again.
+For the unreleased `feature/mfd-qr-pairing-permissions` branch, pairing codes
+expire after two minutes and can be used once. Create a fresh code on the PC
+if it expires or has been used. Scan its QR code or enter it manually; no
+separate PC approval is needed. A fresh QR code also starts pairing if a
+revoked token is still stored in the browser. Device permissions survive
+gateway restarts, but clearing browser data or changing the gateway address or
+port can require pairing again. Earlier releases require PC approval and do
+not preserve pairings after a gateway restart.
 
 ## A field is missing, unknown, or stale
 
@@ -61,8 +66,8 @@ The values must be received with matching timestamps and connection state.
 
 ## Settings or profile errors
 
-Corrupt settings and invalid profile stores are reported rather than silently
-replaced. Profile files are stored under
+Corrupt settings and invalid profile or device-permission stores are reported
+rather than silently replaced. Profile files are stored under
 `%LOCALAPPDATA%\StarCitizenTelemetryGateway`; back up exported profiles before
 moving to another PC. Do not share settings files because they may contain
 sensitive configuration.

@@ -12,18 +12,34 @@ while profiles are stored on the PC and shared with approved displays.
 
 ## Enable and pair
 
+> These pairing instructions describe the unreleased
+> `feature/mfd-qr-pairing-permissions` branch. Earlier releases require a
+> separate PC approval and pairings do not survive a gateway restart.
+
 1. In **Settings > Local MFD**, select a network interface and port, select
    fields under **MFD fields**, and enable local MFD access.
 2. Apply settings and explicitly start collection.
-3. Open the displayed browser URL from a device on the same trusted network.
-4. Create a pairing code in the browser, enter a device label, and approve the
-   pending request in the PC dashboard.
+3. Create a pairing code in the PC dashboard and scan the displayed QR code
+   with the phone or tablet on the same trusted network.
+4. Alternatively, open the browser URL shown on the PC and enter the code
+   manually. Scanning or entering the code authorizes the display immediately;
+   no separate PC approval or device-label entry is needed.
 
-Pairing codes are single-use and expire after two minutes. Approved devices
-can be revoked from the dashboard. Pairing credentials are kept in running
-service memory and browser session storage; devices must pair again after the
-gateway restarts. The gateway supports up to eight active approved browser
-sessions.
+Pairing codes are single-use and expire after two minutes. Anyone who obtains
+the code during that period can use it to pair. The browser stores its token
+and generated display identifier in local storage for the gateway's address
+and port. The identifier belongs to that browser storage, not to the physical
+device. Clearing browser data or changing the gateway address/port can require
+pairing again and may produce a new identifier.
+
+The PC stores approved device records and token hashes in
+`%LOCALAPPDATA%\StarCitizenTelemetryGateway\mfd-devices.json`. Permissions
+survive collection and gateway restarts until revoked. Select an approved
+device in the dashboard and choose **Revoke** to remove its permission and
+disconnect it. To pair again after revocation, create and scan a fresh QR code
+or use **PAIR AGAIN** and enter a fresh code. Scanning a fresh code initiates
+pairing even if the browser still holds an old token. The gateway supports up
+to eight active approved browser sessions.
 
 Local MFD traffic is unencrypted HTTP and WebSocket. The browser connection,
 pairing codes, credentials, and telemetry can be observed or modified by
@@ -41,7 +57,9 @@ indicator reflects only the mocked preview connection.
 
 ## Create and edit layouts
 
-Create a profile and add pages. In **Edit**, search the shared-field library
+Create a profile and add pages. If exactly one profile exists, it is selected
+automatically; otherwise each browser can choose its own active profile. In
+**Edit**, search the shared-field library
 and add:
 
 - **Value** tiles for scalar fields.
