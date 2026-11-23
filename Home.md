@@ -1,9 +1,10 @@
 # Verse Data Gateway Wiki
 
-The Verse Data Gateway is a read-only Windows tray application
-that turns selected local game telemetry into a custom phone or tablet MFD.
-It can also optionally forward a separately selected set of aggregated data
-to a WebSocket receiver you operate.
+Verse Data Gateway is an unofficial, independent community project for
+Star Citizen. This read-only Windows telemetry gateway turns selected game
+data into a customizable phone or tablet MFD (multi-function display). It can
+also optionally forward separately selected, aggregated telemetry to a
+WebSocket receiver you operate.
 
 The gateway does not control the game. Collection and each network destination
 require explicit user action; no telemetry fields are selected automatically.

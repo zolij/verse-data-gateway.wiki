@@ -68,7 +68,7 @@ The values must be received with matching timestamps and connection state.
 
 Corrupt settings and invalid profile or device-permission stores are reported
 rather than silently replaced. Profile files are stored under
-`%LOCALAPPDATA%\StarCitizenTelemetryGateway`; back up exported profiles before
+`%LOCALAPPDATA%\VerseDataGateway`; back up exported profiles before
 moving to another PC. Do not share settings files because they may contain
 sensitive configuration.
 

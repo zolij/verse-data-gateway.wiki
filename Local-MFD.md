@@ -30,7 +30,7 @@ device. Clearing browser data or changing the gateway address/port can require
 pairing again and may produce a new identifier.
 
 The PC stores approved device records and token hashes in
-`%LOCALAPPDATA%\StarCitizenTelemetryGateway\mfd-devices.json`. Permissions
+`%LOCALAPPDATA%\VerseDataGateway\mfd-devices.json`. Permissions
 survive collection and gateway restarts until revoked. Select an approved
 device in the dashboard and choose **Revoke** to remove its permission and
 disconnect it. To pair again after revocation, create and scan a fresh QR code

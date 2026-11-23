@@ -19,7 +19,7 @@ In the unreleased `feature/mfd-qr-pairing-permissions` branch, possession of
 an unexpired one-use pairing code immediately authorizes a display. The browser
 keeps its token and a generated browser identifier in local storage; the PC
 stores approved-device records and token hashes under
-`%LOCALAPPDATA%\StarCitizenTelemetryGateway`. Permissions persist until
+`%LOCALAPPDATA%\VerseDataGateway`. Permissions persist until
 revoked in the dashboard. Neither the code nor the token makes LAN traffic
 confidential.
 
@@ -32,7 +32,7 @@ the application's usage-statistics service or the GitHub update check.
 
 The API key is protected with Windows DPAPI for the current user. Settings and
 the encrypted key are stored under
-`%LOCALAPPDATA%\StarCitizenTelemetryGateway`; do not share these files.
+`%LOCALAPPDATA%\VerseDataGateway`; do not share these files.
 
 ## Application usage statistics
 

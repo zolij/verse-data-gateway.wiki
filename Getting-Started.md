@@ -15,6 +15,10 @@ separate .NET runtime is not required. Current preview releases are unsigned
 and may show a Windows publisher or SmartScreen warning. See the
 [installation and update guide](https://github.com/zolij/verse-data-gateway/blob/main/docs/INSTALLATION.md).
 
+If you installed an earlier version under the previous project name, uninstall
+it and install Verse Data Gateway manually. Previous settings, keys, profiles,
+and device permissions are not imported automatically.
+
 ## Install and enable game telemetry
 
 1. Download `Setup.exe` from [GitHub Releases](https://github.com/zolij/verse-data-gateway/releases),
