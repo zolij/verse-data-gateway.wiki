@@ -13,7 +13,8 @@ while profiles are stored on the PC and shared with approved displays.
 ## Enable and pair
 
 1. In **Settings > Local MFD**, select a network interface and port, select
-   fields under **MFD fields**, and enable local MFD access.
+   fields under **MFD fields**, and enable local MFD access. The default port is
+   `29422`; saved port settings are preserved on upgrade.
 2. Apply settings and explicitly start collection.
 3. Create a pairing code in the PC dashboard and scan the displayed QR code
    with the phone or tablet on the same trusted network.
