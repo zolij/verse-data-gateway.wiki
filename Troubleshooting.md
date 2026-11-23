@@ -10,7 +10,7 @@ not guaranteed. If the game is running LIVE, switch to the PTU build before
 troubleshooting the connection.
 
 - Confirm the game's local telemetry service is enabled using the persistent
-  `user.cfg` setup in [Getting Started](https://github.com/zolij/sc-telemetry-gateway/wiki/Getting-Started#install-and-enable-game-telemetry).
+  `user.cfg` setup in [Getting Started](https://github.com/zolij/verse-data-gateway/wiki/Getting-Started#install-and-enable-game-telemetry).
   Check that its port matches **Settings > Game > Game port**. For a quick
   current-session test, the same settings can be entered in the game console.
 - Select **Start collection**; collection is paused on launch and does not
@@ -59,7 +59,7 @@ The values must be received with matching timestamps and connection state.
 - Check the collection status for authentication, protocol, or network errors.
   A 401/403 or permanent protocol rejection requires user intervention.
 - Ensure the receiver authenticates the WebSocket upgrade, accepts batches
-  according to the [protocol](https://github.com/zolij/sc-telemetry-gateway/blob/main/docs/PROTOCOL.md), and acknowledges each
+  according to the [protocol](https://github.com/zolij/verse-data-gateway/blob/main/docs/PROTOCOL.md), and acknowledges each
   matching batch ID.
 - A disconnected receiver can cause backlog and eventual queue drops. The
   in-memory queue is bounded and is not a durable store.
@@ -73,4 +73,4 @@ moving to another PC. Do not share settings files because they may contain
 sensitive configuration.
 
 For install, update, and uninstall problems, see the
-[installation guide](https://github.com/zolij/sc-telemetry-gateway/blob/main/docs/INSTALLATION.md).
+[installation guide](https://github.com/zolij/verse-data-gateway/blob/main/docs/INSTALLATION.md).

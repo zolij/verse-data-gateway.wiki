@@ -13,11 +13,11 @@
 The application is distributed as a self-contained Windows installer; a
 separate .NET runtime is not required. Current preview releases are unsigned
 and may show a Windows publisher or SmartScreen warning. See the
-[installation and update guide](https://github.com/zolij/sc-telemetry-gateway/blob/main/docs/INSTALLATION.md).
+[installation and update guide](https://github.com/zolij/verse-data-gateway/blob/main/docs/INSTALLATION.md).
 
 ## Install and enable game telemetry
 
-1. Download `Setup.exe` from [GitHub Releases](https://github.com/zolij/sc-telemetry-gateway/releases),
+1. Download `Setup.exe` from [GitHub Releases](https://github.com/zolij/verse-data-gateway/releases),
    install it for your Windows user, and launch the app.
 2. Configure the local telemetry service persistently in `user.cfg`. For the
    supported PTU build, create or edit the file in the build folder's root,
@@ -57,7 +57,7 @@ actions or expose game-control RPCs.
 
 ## PC dashboard
 
-![Windows desktop dashboard of Star Citizen Telemetry Gateway](https://raw.githubusercontent.com/wiki/zolij/sc-telemetry-gateway/assets/sample-desktop-dashboard.png)
+![Windows desktop dashboard of Verse Data Gateway](https://raw.githubusercontent.com/wiki/zolij/verse-data-gateway/assets/sample-desktop-dashboard.png)
 
 This screenshot shows the earlier PC-approval pairing interface. It uses
 temporary synthetic settings, with collection paused and no game telemetry
@@ -84,12 +84,12 @@ connected; the unreleased QR-pairing dashboard differs.
 
 The local MFD uses unencrypted HTTP and WebSocket traffic. Do not expose its
 port to an untrusted network or forward it through your router. See
-[Local MFD](https://github.com/zolij/sc-telemetry-gateway/wiki/Local-MFD) for profile and network details.
+[Local MFD](https://github.com/zolij/verse-data-gateway/wiki/Local-MFD) for profile and network details.
 
 ## Optional remote upload
 
 Remote forwarding is independent of the MFD. Configure a WSS endpoint and API
 key under **Settings > Remote upload**, choose fields under **Remote fields**,
 apply settings, and start collection explicitly. You must provide a receiver
-that implements the [protocol and acknowledgement contract](https://github.com/zolij/sc-telemetry-gateway/blob/main/docs/PROTOCOL.md).
+that implements the [protocol and acknowledgement contract](https://github.com/zolij/verse-data-gateway/blob/main/docs/PROTOCOL.md).
 The remote field selection does not change the MFD selection.

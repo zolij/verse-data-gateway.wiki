@@ -1,6 +1,6 @@
-# Star Citizen Telemetry Gateway Wiki
+# Verse Data Gateway Wiki
 
-The Star Citizen Telemetry Gateway is a read-only Windows tray application
+The Verse Data Gateway is a read-only Windows tray application
 that turns selected local game telemetry into a custom phone or tablet MFD.
 It can also optionally forward a separately selected set of aggregated data
 to a WebSocket receiver you operate.
@@ -17,22 +17,22 @@ The local MFD is unencrypted and should only be used on a trusted network.
 
 ## Guides
 
-- [Getting started](https://github.com/zolij/sc-telemetry-gateway/wiki/Getting-Started): install the app, enable the game
+- [Getting started](https://github.com/zolij/verse-data-gateway/wiki/Getting-Started): install the app, enable the game
   telemetry service, and start a local session.
-- [Local phone/tablet MFD](https://github.com/zolij/sc-telemetry-gateway/wiki/Local-MFD): network setup, pairing, profiles,
+- [Local phone/tablet MFD](https://github.com/zolij/verse-data-gateway/wiki/Local-MFD): network setup, pairing, profiles,
   widgets, and automatic page switching.
-- [Remote receiver](https://github.com/zolij/sc-telemetry-gateway/wiki/Remote-Receiver): optional WSS forwarding and receiver
+- [Remote receiver](https://github.com/zolij/verse-data-gateway/wiki/Remote-Receiver): optional WSS forwarding and receiver
   requirements.
-- [Privacy and safety](https://github.com/zolij/sc-telemetry-gateway/wiki/Privacy-and-Safety): network exposure, local data,
+- [Privacy and safety](https://github.com/zolij/verse-data-gateway/wiki/Privacy-and-Safety): network exposure, local data,
   update checks, and optional application usage statistics.
-- [Troubleshooting](https://github.com/zolij/sc-telemetry-gateway/wiki/Troubleshooting): common setup and connection issues.
+- [Troubleshooting](https://github.com/zolij/verse-data-gateway/wiki/Troubleshooting): common setup and connection issues.
 
 ## Project documentation
 
-For version-specific details, see the [README](https://github.com/zolij/sc-telemetry-gateway/blob/main/README.md), the
-[installation and update guide](https://github.com/zolij/sc-telemetry-gateway/blob/main/docs/INSTALLATION.md), the
-[receiver and local MFD protocol](https://github.com/zolij/sc-telemetry-gateway/blob/main/docs/PROTOCOL.md), and the
-[usage statistics documentation](https://github.com/zolij/sc-telemetry-gateway/blob/main/docs/USAGE-STATISTICS.md).
+For version-specific details, see the [README](https://github.com/zolij/verse-data-gateway/blob/main/README.md), the
+[installation and update guide](https://github.com/zolij/verse-data-gateway/blob/main/docs/INSTALLATION.md), the
+[receiver and local MFD protocol](https://github.com/zolij/verse-data-gateway/blob/main/docs/PROTOCOL.md), and the
+[usage statistics documentation](https://github.com/zolij/verse-data-gateway/blob/main/docs/USAGE-STATISTICS.md).
 
 Star Citizen and related marks belong to their respective owners. This is an
 independent community project and is not affiliated with or endorsed by Cloud

@@ -21,7 +21,7 @@ defaults to five seconds.
 The client sends selected snapshots, statistics over samples in each window,
 and buffered game events. The receiver must authenticate the WebSocket
 upgrade using `Authorization: Bearer <api-key>`, accept the
-[`telemetry.batch` protocol](https://github.com/zolij/sc-telemetry-gateway/blob/main/docs/PROTOCOL.md), persist or queue the whole
+[`telemetry.batch` protocol](https://github.com/zolij/verse-data-gateway/blob/main/docs/PROTOCOL.md), persist or queue the whole
 batch according to its contract, and send a matching acknowledgement.
 
 The client retries eligible network and server failures. Replayed batches keep
@@ -46,9 +46,9 @@ continues. API keys are protected using Windows DPAPI for the current user.
 Implement the protocol directly or use a WebSocket-capable reverse proxy. The
 receiver's WSS endpoint and authentication policy are yours to operate; the
 gateway does not require Cloudflare. See the
-[protocol specification](https://github.com/zolij/sc-telemetry-gateway/blob/main/docs/PROTOCOL.md),
-[JSON Schema](https://github.com/zolij/sc-telemetry-gateway/blob/main/docs/telemetry.schema.json), and
-[deployment guide](https://github.com/zolij/sc-telemetry-gateway/blob/main/docs/DEPLOYMENT.md).
+[protocol specification](https://github.com/zolij/verse-data-gateway/blob/main/docs/PROTOCOL.md),
+[JSON Schema](https://github.com/zolij/verse-data-gateway/blob/main/docs/telemetry.schema.json), and
+[deployment guide](https://github.com/zolij/verse-data-gateway/blob/main/docs/DEPLOYMENT.md).
 
 Forwarding telemetry is a separate privacy decision. The receiver operator
 controls data access and retention after receipt.

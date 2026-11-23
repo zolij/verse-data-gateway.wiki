@@ -45,7 +45,7 @@ When enabled, reports contain a random installation ID, app version, and
 whether the user-started collection process is running. They do not contain
 game telemetry, player names, receiver addresses, API keys, or hardware IDs.
 The ID is pseudonymous, not anonymous. Cloudflare sees normal network metadata,
-including the IP address. See [Usage statistics](https://github.com/zolij/sc-telemetry-gateway/blob/main/docs/USAGE-STATISTICS.md)
+including the IP address. See [Usage statistics](https://github.com/zolij/verse-data-gateway/blob/main/docs/USAGE-STATISTICS.md)
 for processing, retention, and limitations.
 
 ## Updates
@@ -54,4 +54,4 @@ Installed copies can check public GitHub Releases. Checks send normal request
 metadata such as the IP address and User-Agent, not telemetry values or the
 receiver URL/API key. Automatic checks only notify; downloading and installation
 each require confirmation. Unsigned preview updates require an explicit opt-in.
-See the [installation and update guide](https://github.com/zolij/sc-telemetry-gateway/blob/main/docs/INSTALLATION.md).
+See the [installation and update guide](https://github.com/zolij/verse-data-gateway/blob/main/docs/INSTALLATION.md).

@@ -49,7 +49,7 @@ analytics service, or runtime asset download is used for this local interface.
 
 ## Example display
 
-![Custom flight deck displaying sample speed, shield, hydrogen, and hull values](https://raw.githubusercontent.com/wiki/zolij/sc-telemetry-gateway/assets/sample-flight-deck.png)
+![Custom flight deck displaying sample speed, shield, hydrogen, and hull values](https://raw.githubusercontent.com/wiki/zolij/verse-data-gateway/assets/sample-flight-deck.png)
 
 This is the actual MFD interface rendered with synthetic example values in a
 local browser preview. It is not a live game capture; the displayed **LIVE**
@@ -66,7 +66,7 @@ and add:
 - **Status** tiles with exact raw-value labels and a fixed color palette.
 - **List** tiles for repeated fields.
 
-![MFD profile editor with a sample layout and shared-field library](https://raw.githubusercontent.com/wiki/zolij/sc-telemetry-gateway/assets/sample-profile-editor.png)
+![MFD profile editor with a sample layout and shared-field library](https://raw.githubusercontent.com/wiki/zolij/verse-data-gateway/assets/sample-profile-editor.png)
 
 This editor screenshot also uses synthetic values and fields. Changes shown in
 the editor are a draft until **Save to PC**.
@@ -108,7 +108,7 @@ support; on iPhone/iPad, adding the page to the Home Screen and launching it
 there can provide a standalone display. Exit Focus, Escape, or the browser's
 fullscreen exit returns to the normal view.
 
-![Sample flight deck in Focus Mode with page navigation and instruments](https://raw.githubusercontent.com/wiki/zolij/sc-telemetry-gateway/assets/sample-focus-mode.png)
+![Sample flight deck in Focus Mode with page navigation and instruments](https://raw.githubusercontent.com/wiki/zolij/verse-data-gateway/assets/sample-focus-mode.png)
 
 This Focus Mode example uses synthetic telemetry in a local browser preview;
 the **LIVE** indicators reflect a mocked connection, not a live game capture.
@@ -126,5 +126,5 @@ this page**. Enable `events.events.type` in PC MFD settings and restart
 collection for event data. Events assigned to a page are unique within that
 profile. Only new events switch pages; events received while editing or
 disconnected are not replayed later. See the
-[protocol guide](https://github.com/zolij/sc-telemetry-gateway/blob/main/docs/PROTOCOL.md#custom-mfd-profiles) for the API and
+[protocol guide](https://github.com/zolij/verse-data-gateway/blob/main/docs/PROTOCOL.md#custom-mfd-profiles) for the API and
 profile rules.
