@@ -26,7 +26,7 @@ and may show a Windows publisher or SmartScreen warning. See the
    per line:
 
    ```text
-   grpc.client.server.port = 29421
+   grpc.client.server.port = 29420
    grpc.client.server.external = 0
    server.game.telemetry.enabled = 1
    ```
@@ -35,7 +35,7 @@ and may show a Windows publisher or SmartScreen warning. See the
 
    - `grpc.client.server.port` chooses the local gRPC telemetry port. The
      gateway's **Settings > Game > Game port** must match it. The gateway
-     defaults to `29421`, which is used in this example. Saved port settings
+     defaults to `29420`, which is used in this example. Saved port settings
      are preserved on upgrade, so check the gateway setting and `user.cfg`
      together.
    - `grpc.client.server.external = 0` keeps the game service from accepting
@@ -74,7 +74,7 @@ connected; the unreleased QR-pairing dashboard differs.
 
 1. In **Settings > Local MFD**, choose a network interface and port on a
    trusted network, select the fields under **MFD fields**, and enable local
-   MFD access. The default MFD port is `29422`. No interface or fields are
+   MFD access. The default MFD port is `29421`. No interface or fields are
    selected by default.
 2. Apply settings, then start collection.
 3. Create a pairing code in the PC dashboard. On a device on the same network,
